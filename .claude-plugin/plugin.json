@@ -1,0 +1,19 @@
+{
+  "name": "casual-game-studio",
+  "version": "0.1.0",
+  "description": "A casual game studio for Claude Code: a staged workflow and eight specialist agents that take a game idea or reference video to a tested Unity or Flutter build.",
+  "author": {
+    "name": "bhasindhruv117",
+    "url": "https://github.com/bhasindhruv117"
+  },
+  "keywords": [
+    "game-development",
+    "unity",
+    "flutter",
+    "mobile",
+    "casual-games"
+  ],
+  "homepage": "https://github.com/bhasindhruv117/casual-game-studio",
+  "repository": "https://github.com/bhasindhruv117/casual-game-studio",
+  "license": "MIT"
+}

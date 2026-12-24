@@ -1,0 +1,14 @@
+{
+  "name": "casual-game-studio",
+  "description": "Casual game development workflow for Unity and Flutter",
+  "owner": {
+    "name": "bhasindhruv117"
+  },
+  "plugins": [
+    {
+      "name": "casual-game-studio",
+      "source": "./",
+      "description": "Staged workflow and specialist agents for building casual mobile games in Unity or Flutter"
+    }
+  ]
+}
