@@ -1,7 +1,7 @@
 {
   "name": "casual-game-studio",
-  "version": "0.2.0",
-  "description": "A casual game studio for Claude Code: a staged workflow and eight specialist agents that take a game idea or reference video to a tested Unity or Flutter build.",
+  "version": "0.3.0",
+  "description": "A casual game studio for Claude Code: a staged workflow and nine specialist agents that take a game idea or reference video to a tested Unity or Flutter build.",
   "author": {
     "name": "bhasindhruv117",
     "url": "https://github.com/bhasindhruv117"

@@ -21,11 +21,18 @@ You can also give the path of a gameplay video. Run the command with nothing aft
 
 It adds `CLAUDE.md`, `docs/WORKFLOW.md` and `docs/STATUS.md` to the project, without overwriting your files. It stops for your approval at the main gates; say so if you would rather have it carry on to a finished build. It always stops for spending, accounts, signing keys and store submission.
 
+To design or review a game's architecture on its own:
+
+```
+/casual-game-studio:software-architect review the save system
+```
+
 ## The team
 | Agent | Work |
 |---|---|
 | game-designer | Concept, rules, economy |
-| tech-lead | Architecture, project setup |
+| software-architect | System design, saves, data flow, architecture reviews |
+| tech-lead | Project setup, packages, tasks |
 | unity-developer, flutter-developer | Gameplay, UI, builds |
 | ui-artist | Style, assets, animation, audio |
 | content-designer | Levels, word lists, validation |

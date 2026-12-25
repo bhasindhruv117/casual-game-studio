@@ -20,7 +20,7 @@ Request: $ARGUMENTS
 If a reference video is given, extract frames with ffmpeg into `docs/reference/`: an overview, then dense frames around each animation. Write the measured timings into the GDD. Match the polish with original names, characters and art.
 
 ## Run the stages
-Follow `docs/WORKFLOW.md`. The agents are `game-designer`, `tech-lead`, `unity-developer`, `flutter-developer`, `ui-artist`, `content-designer`, `qa-tester` and `release-manager`, all with the prefix `casual-game-studio:`. By using this skill the user has asked for work to be delegated to them.
+Follow `docs/WORKFLOW.md`. The agents are `game-designer`, `software-architect`, `tech-lead`, `unity-developer`, `flutter-developer`, `ui-artist`, `content-designer`, `qa-tester` and `release-manager`, all with the prefix `casual-game-studio:`. By using this skill the user has asked for work to be delegated to them.
 
 - Brief each agent with the goal, input docs, files it owns and acceptance criteria. Two agents never edit the same files at the same time.
 - Fix the shared contracts first (GDD, asset names and sizes, folder ownership). Art and code can then run in parallel, with placeholders until the art arrives.

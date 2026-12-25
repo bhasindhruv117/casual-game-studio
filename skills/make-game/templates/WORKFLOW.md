@@ -6,7 +6,7 @@ Stages run in order. A gate must pass before the next stage starts. **USER** gat
 |---|---|---|---|---|
 | 0 | Concept and engine choice | game-designer (tech-lead) | `docs/CONCEPT.md`, one page | **G0 USER**: idea, engine and scope approved |
 | 1 | Design | game-designer (ui-artist) | `docs/GDD.md` | **G1 USER**: rules have no gaps; MVP list frozen |
-| 2 | Technical plan | tech-lead | `docs/TECH.md`, task list, project skeleton | G2: empty project builds and tests run |
+| 2 | Technical plan | software-architect, then tech-lead | `docs/ARCHITECTURE.md`, `docs/TECH.md`, task list, project skeleton | G2: design covers every MVP system; empty project builds and tests run |
 | 3 | Prototype | engine developer | Core loop with placeholder art | **G3 USER**: user plays it. Fun, change, or stop |
 | 4 | Look and feel | ui-artist | `docs/ART.md`, key screens, asset list | **G4 USER**: visual direction approved |
 | 5 | Production | engine developer, content-designer, ui-artist | All MVP features, content, art, audio | G5: every MVP item works on a device or emulator |
@@ -40,6 +40,8 @@ If both fit, choose the one whose existing code covers more of the MVP. For Flut
 | Card, board | Rules accuracy, AI opponent, undo | Rules engine with unit tests |
 
 ## Production loop (stages 5 to 7)
+Before the first task, software-architect reviews the prototype code against `docs/ARCHITECTURE.md`. Fix what would be costly to change later.
+
 1. Orchestrator picks the next task in dependency order.
 2. Developer builds it, with tests for game logic.
 3. qa-tester checks it against the acceptance criteria in the running game.
