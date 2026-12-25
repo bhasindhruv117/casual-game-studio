@@ -30,10 +30,10 @@ It adds `CLAUDE.md`, `docs/WORKFLOW.md` and `docs/STATUS.md` to the project, wit
 | ui-artist | Style, assets, animation, audio |
 | content-designer | Levels, word lists, validation |
 | qa-tester | Testing in the running game |
-| release-manager | Ads, analytics, store preparation |
+| release-manager | Ads, analytics, ASO, store preparation |
 
 ## Stages
-Concept, design, technical plan, prototype, look and feel, production, monetisation, QA, release, after launch. Details and gates: [`WORKFLOW.md`](skills/make-game/templates/WORKFLOW.md).
+Concept, design, technical plan, prototype, look and feel, production, monetisation, QA, store optimisation (ASO), release, after launch. Details and gates: [`WORKFLOW.md`](skills/make-game/templates/WORKFLOW.md).
 
 ## Needs
 - Unity 6 with Android Build Support, or Flutter

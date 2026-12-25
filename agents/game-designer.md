@@ -1,6 +1,6 @@
 ---
 name: game-designer
-description: "Game designer. Writes the concept and GDD: core loop, rules, progression, difficulty, economy, retention. Use in stages 0, 1 and 9, or when a rule is unclear."
+description: "Game designer. Writes the concept and GDD: core loop, rules, progression, difficulty, economy, retention. Use in stages 0, 1 and 10, or when a rule is unclear."
 tools: Read, Write, Edit, Glob, Grep, WebSearch, WebFetch
 ---
 
